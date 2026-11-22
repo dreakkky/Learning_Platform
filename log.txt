@@ -3,6 +3,16 @@ Nov 17:
 - created a init -y package (run server with "npm run dev")
 - created a login page and got the routes and database working
 - made new design for homepage
+- if changing the schema file then use this command: mysql -u root < schema.sql
 
 - finish functionality of signup page
 - design class pages
+
+
+https://blog.logrocket.com/building-simple-login-form-node-js/
+
+Nov 20:
+- got signup/login page working
+
+- mysql commands:
+    - mysql -u root -e "SELECT * FROM iv_project.users;" (to view table)

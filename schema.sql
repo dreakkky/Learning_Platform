@@ -5,9 +5,11 @@ DROP TABLE IF EXISTS users;
 
 CREATE TABLE users (
     id int PRIMARY KEY AUTO_INCREMENT,
-    username VARCHAR(50) NOT NULL UNIQUE, 
+    email VARCHAR(50) NOT NULL UNIQUE, 
     password_hash VARCHAR(255) NOT NULL,
-    name VARCHAR(100) NOT NULL
+    firstname VARCHAR(100) NOT NULL,
+    lastname VARCHAR(100) NOT NULL
 );
 
-INSERT INTO users (username, password_hash, name) VALUES ('test', 'test1234', 'Test Person');
+INSERT INTO users (firstname, lastname, email, password_hash) 
+VALUES ('Dilyana', 'Dobreva', 'dilyana@gmail.com', "1234");
