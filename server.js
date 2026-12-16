@@ -20,7 +20,8 @@ const db = mysql.createConnection({
 // connect to database
 db.connect((err) => {
   if(err) {
-    console.log(error);
+    console.error('MySQL connection failed:', err);
+    return;
   } else {
     console.log("MySql connected... ");
   }
